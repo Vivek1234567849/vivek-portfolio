@@ -9,7 +9,7 @@ import Education from './components/Education.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import Loader from './components/Loader.jsx';
-import CvModal from './components/CvModal.jsx';
+import CvModal from './assets/images/M_Vivek_Resume.pdf';
 import CustomCursor from './components/CustomCursor.jsx';
 import { useMousePosition } from './hooks/useMousePosition.js';
 import { useTheme } from './hooks/useTheme.js';
